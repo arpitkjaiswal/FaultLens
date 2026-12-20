@@ -66,7 +66,8 @@ function storedConfig(): ConnectionConfig {
       return c as ConnectionConfig;
     }
   } catch {}
-  return defaults;
+  if (process.env.NEXT_PUBLIC_API_MODE === 'demo' || process.env.NEXT_PUBLIC_API_MODE === 'http') return defaults;
+  return { ...defaults, mode: ['localhost', '127.0.0.1'].includes(window.location.hostname) ? 'http' : 'demo' };
 }
 
 function storedAuth(): AuthState {
