@@ -20,6 +20,8 @@ Trigger a checkout failure, trace it across three services and inspect the teste
 
 [Quick start](#quick-start) · [Architecture](docs/ARCHITECTURE.md) · [API Reference](docs/CONTRACTS.md) · [Demo Guide](docs/MVP.md) · [Frontend integration](docs/FRONTEND_API.md)
 
+**[Open the AWS-hosted interactive demo](https://faultlens.amplify.app)** · Browser fixtures; the FastAPI and LangGraph backend runs locally in the full-stack setup below.
+
 **[▶ Watch the 2-minute demo](https://raw.githubusercontent.com/arpitkjaiswal/FaultLens/main/docs/faultlens-tour.mp4)** · English narration and captions · [MP4 file](docs/faultlens-tour.mp4)
 
 [![Watch FaultLens investigate a duplicate charge, verify the patch and record a developer review](docs/faultlens.webp)](https://raw.githubusercontent.com/arpitkjaiswal/FaultLens/main/docs/faultlens-tour.mp4)
